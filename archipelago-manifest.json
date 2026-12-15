@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "repository": "TreZc0/OoTR-APWorld",
+  "game": "Ocarina of Time",
+  "module": "oot",
+  "client": "Ocarina of Time Client",
+  "patch_suffixes": [
+    ".apoot"
+  ],
+  "releases": [
+    {
+      "tag": "v9.1.0-release13",
+      "asset": "oot.apworld",
+      "sha256": "3c8c2a110ffe90e75508271cc74fbf61cc59c56213aa357950516f85e0943678",
+      "world_version": "9.1.0"
+    },
+    {
+      "tag": "v9.1.0-release12",
+      "asset": "oot.apworld",
+      "sha256": "c1bc38bb324022efb2051113855be77a703e4d235b3f658c33c214dfcd022867",
+      "world_version": "9.1.0"
+    }
+  ]
+}
